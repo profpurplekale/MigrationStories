@@ -1,7 +1,7 @@
 ---
 layout: essay
-title: "Sample Essay: Final Project Template"
-student: "Student Name"
+title: "imggrations"
+student: "jesus"
 course: "US Immigration History, Fall 2026"
 kicker: "Sample Essay"
 summary: "A placeholder essay showing how a family story about migrating for economic opportunity might be organized."
@@ -13,7 +13,7 @@ lead-image-caption: "Sample placeholder. Describe the photograph or object and c
 position: 1
 ---
 
-This is a sample introduction. In a finished essay, this paragraph introduces readers to your family migration story:  naming who they are and their relationship to the student, why they moved, where they moved from and where they settled.It names the people and places and gives just enough background to make readers curious. A student would write about 100 to 120 words here. This sample imagines a family that left a rural community in search of steadier work, joined relatives who had already moved, and slowly built a new life in a city far from home.100-120 words.  
+I am going to tell about how immigrants passed through the border and how they did in the first, and how they felt going through it. Which this person is really close to me which i can not name who they are since. They are not comfortable sharing their name, but their story told is 100 percent anecdotal data. Interviewed couple times and telling you in my words what’s here story. Some of the story I won’t be telling since she is not comfortable talking about it.  
 
 ## The journey: Historical context and impacts 
 
