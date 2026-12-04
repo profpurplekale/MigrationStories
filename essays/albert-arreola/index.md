@@ -21,7 +21,7 @@ summary: "From Mexico to Los Angeles and eventually New Mexico: my father's jour
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: 1.jpg
+lead-image:  images/1.jpg
 lead-image-alt: "Short description of the image for screen readers"
 lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
 
