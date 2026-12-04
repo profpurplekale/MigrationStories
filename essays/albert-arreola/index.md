@@ -21,7 +21,7 @@ summary: "From Mexico to Los Angeles and eventually New Mexico: my father's jour
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image:  images/1.jpg
+lead-image: images/my-image.jpg
 lead-image-alt: "Short description of the image for screen readers"
 lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
 
@@ -76,7 +76,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 ## Subheader 3:  Meaningful object, song, food 
 
  {% include essay/figure.html
-  image="images/lease-image.jpg"
+  image="images/town-image.jpg"
   alt="Placeholder for a photograph of an important object or place"
   caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
 %}
@@ -86,7 +86,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 ## Subheader 4: 4-8 words Identity and Place in Society
 
 {% include essay/figure.html
-  image="![/essays/template/images/placeholder.svg](images/2.jpg)"
+  image="/essays/template/images/map-image.jpg"
   alt="Placeholder for an archival photograph"
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
