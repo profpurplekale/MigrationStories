@@ -7,21 +7,21 @@
 layout: essay
 
 # Title of your project
-title: "Albert's Project"
+title: "The Search for a Better Future: My Father's Journey to America"
 
 # Your name and course (shown under the title)
-student: "Your Name"
+student: "Alberto Arreola"
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
-kicker: "Place to Place"
+kicker: "In search for Opportunity"
 
 # One sentence that appears on the home page card and under the title
-summary: "One sentence that tells readers what your family's migration story is about."
+summary: "From Mexico to Los Angeles and eventually New Mexico: my father's journey in search of opportunity and a better life."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: images/lease-image.jpg
+lead-image: namiquipa-image.png
 lead-image-alt: "Short description of the image for screen readers"
 lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
 

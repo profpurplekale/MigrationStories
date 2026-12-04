@@ -7,10 +7,10 @@
 layout: essay
 
 # Title of your project
-title: "My Grandfather's Search for Gold Mountain"
+title: "The Search for a Better Future: My Father's Journey to America"
 
 # Your name and course (shown under the title)
-student: "Your Name"
+student: "Alberto Arreola"
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
