@@ -48,7 +48,11 @@ lead-image-caption: "What the image shows, who is in it, and the source. Example
 Migration for many people is often driven by the hope of a better future. My father Armando Arreola left his home in Mexico at only eighteen years old due to limited economic opportunities. He decided he wanted to build a future for himself and improve both his own life as well as the lives of his parents. His story shows the courage, sacrifice, and the resilience in the pursuit of a better life. 
 ## The Journey Toward Opportunity
 
-This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+My father's migration journey was motivated primarily by economic opportunity. As a young adult in Mexico, he felt there were limited ways to earn enough money to support himself and help his family. Like many immigrants throughout United States history, he was influenced by both push and pull factors. Limited opportunities in Mexico pushed him to leave, while the possibility of stable work in the United States pulled him northward.
+
+His journey was neither quick nor simple. Without enough money to reach Los Angeles directly, he traveled in stages through Sonora and Arizona, working along the way to finance the remainder of the trip. The trip ultimately lasted close to four months. His experience reflects broader migration patterns where economic necessity often required migrants to take significant risks and endure uncertainty.
+
+The feelings of loneliness and hope expressed in the Angel Island Immigration Station poems mirror many of the emotions that accompanied my father's journey. Although the circumstances differed, both reveal how migration often involves leaving behind family, familiarity, and security in pursuit of a better future. His story also reflects Natalia Molina's discussion of how Mexican migrants became an important part of American society while often facing challenges of belonging and acceptance (Molina 2010).
 
 
 ## Subheader 2: Personal context and impact on family (4-8 words)
@@ -76,7 +80,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 ## Subheader 3:  Meaningful object, song, food 
 
  {% include essay/figure.html
-  image="/essays/alberto-arreola/images/map-image.jpg"
+  image="![/essays/alberto-arreola/images/map-image.jpg](images/escapular-image.jpg)"
   alt="Placeholder for a photograph of an important object or place"
   caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
 %}
@@ -86,7 +90,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 ## Subheader 4: 4-8 words Identity and Place in Society
 
 {% include essay/figure.html
-  image="/essays/alberto-arreola/images/town-image.jpg"
+  image="![/essays/alberto-arreola/images/town-image.jpg](images/town-image.jpg)"
   alt="Placeholder for an archival photograph"
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
