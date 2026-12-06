@@ -84,6 +84,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
   alt="Placeholder for a photograph of an important object or place"
   caption="A religious scapular carried during migration that symbolized faith, protection, and a connection to family traditions."
 %}
+
 One of the most meaningful objects associated with my father's migration story is the scapular he carried with him during his journey. Although small in size, it provided a powerful sense of comfort and connection. As he traveled through unfamiliar places and faced uncertainty about the future, the scapular served as a reminder of his faith, family, and home.
 
 The worn fabric and religious imagery symbolize more than personal belief. They represent the emotional support migrants often carry with them when they leave familiar places behind. For my father, the scapular reflected hope and protection during difficult moments. Today, it remains a reminder of the sacrifices he made and the opportunities his migration created for future generations of our family.
