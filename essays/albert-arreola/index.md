@@ -55,7 +55,7 @@ His journey was neither quick nor simple. Without enough money to reach Los Ange
 The feelings of loneliness and hope expressed in the Angel Island Immigration Station poems mirror many of the emotions that accompanied my father's journey. Although the circumstances differed, both reveal how migration often involves leaving behind family, familiarity, and security in pursuit of a better future. His story also reflects Natalia Molina's discussion of how Mexican migrants became an important part of American society while often facing challenges of belonging and acceptance (Molina 2010).
 
 
-## Subheader 2: Personal context and impact on family (4-8 words)
+## Family Sacrifice and New Beginnings
 
 {% comment %}
   AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
@@ -77,17 +77,18 @@ Use a sentence or two to introduce the clip and explain why you chose it.
 This sample paragraph describes the journey as a whole. Draw upon your oral history to discuss the personal goals for the family members moving to a different geographic area. Were there personal push (motivations to leave), pull (motivations to move to the destination), or chain migration (family/community connections) factors for migration? What specific opportunities, challenges, disruptions, changes resulted for specific famliy members? How did it meet expectations or require adjustments? Be as specific as you can.  Cite relevant class sources explains how this relates to broader patterns of migration history using  Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
 
-## Subheader 3:  Meaningful object, song, food 
+## A Symbol of Faith and Protection
 
  {% include essay/figure.html
   image="![/essays/alberto-arreola/images/map-image.jpg](images/escapular-image.jpg)"
   alt="Placeholder for a photograph of an important object or place"
-  caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
+  caption="A religious scapular carried during migration that symbolized faith, protection, and a connection to family traditions."
 %}
+One of the most meaningful objects associated with my father's migration story is the scapular he carried with him during his journey. Although small in size, it provided a powerful sense of comfort and connection. As he traveled through unfamiliar places and faced uncertainty about the future, the scapular served as a reminder of his faith, family, and home.
 
- This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+The worn fabric and religious imagery symbolize more than personal belief. They represent the emotional support migrants often carry with them when they leave familiar places behind. For my father, the scapular reflected hope and protection during difficult moments. Today, it remains a reminder of the sacrifices he made and the opportunities his migration created for future generations of our family.
 
-## Subheader 4: 4-8 words Identity and Place in Society
+## Identity, Belonging, and Home
 
 {% include essay/figure.html
   image="![/essays/alberto-arreola/images/town-image.jpg](images/town-image.jpg)"
@@ -95,12 +96,13 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
-This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+Although my father left Mexico as a young adult, his identity today reflects both his Mexican heritage and his experiences living in the United States. He remains connected to the culture, traditions, and family relationships that shaped his early life while also embracing the opportunities and communities he found in America.
+
+His story connects to themes discussed by Natalia Molina regarding belonging and citizenship. Mexican immigrants have often faced questions about where they belong despite contributing significantly to American society (Molina 2010). My father's experiences also parallel some of the themes found in Zitkala-Sa's writing about maintaining identity while adapting to new environments. Rather than choosing one identity over another, my father developed a sense of belonging that includes both his Mexican roots and his life in the United States.
 
 
 ## Subheader 5: What this project taught me 
-
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+This project helped me see my father's migration story from a new perspective. Before conducting the interview, I knew some basic details about his journey, but I did not fully understand the sacrifices, uncertainty, and determination involved. Learning about his experiences made immigration history feel more personal and meaningful. It also helped me understand how individual stories connect to larger historical patterns. Most importantly, the project gave me a greater appreciation for the opportunities and experiences that resulted from his decision to migrate.
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
