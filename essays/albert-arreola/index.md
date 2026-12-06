@@ -68,7 +68,7 @@ The feelings of loneliness and hope expressed in the Angel Island Immigration St
 {% endcomment %}
 
 {% include essay/audio.html
-  file="audio/sample-clip.wav"
+  file="audio/audio-clip.mp3"
   caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
 %}
 
