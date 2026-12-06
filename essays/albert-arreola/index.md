@@ -81,7 +81,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 
  {% include essay/figure.html
   image="!/essays/alberto-arreola/images/escapular-image.jpg"
-  alt="Placeholder for a photograph of an important object or place"
+  alt="/images/escapular-image.jpg"
   caption="A religious scapular carried during migration that symbolized faith, protection, and a connection to family traditions."
 %}
 
