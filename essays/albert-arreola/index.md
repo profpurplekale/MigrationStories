@@ -80,7 +80,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 ## A Symbol of Faith and Protection
 
  {% include essay/figure.html
-  image="!/essays/alberto-arreola/images/escapular-image.jpg"
+  image="!/essays/images/escapular-image.jpg"
   alt="/images/escapular-image.jpg"
   caption="A religious scapular carried during migration that symbolized faith, protection, and a connection to family traditions."
 %}
@@ -92,7 +92,7 @@ The worn fabric and religious imagery symbolize more than personal belief. They 
 ## Identity, Belonging, and Home
 
 {% include essay/figure.html
-  image="/essays/alberto-arreola/images/town-image.jpg"
+  image="/essays//images/town-image.jpg"
   alt="Placeholder for an archival photograph"
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
