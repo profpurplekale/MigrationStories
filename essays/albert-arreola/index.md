@@ -115,8 +115,12 @@ This project helped me see my father's migration story from a new perspective. B
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+Arreola, Armando. Oral history interview. Interviewed by Alberto Arreola. Albuquerque, New Mexico, November 1, 2026.
 
 ### Secondary sources
 
-List the articles, books, and class readings you cited, in Chicago style.
+Angel Island Immigration Station Foundation. "Angel Island Immigration Station Poems." Island 6, 95, 100, 116, 117, and Voices 30.
+
+Molina, Natalia. "In a Race All Their Own: The Quest to Make Mexicans Ineligible for U.S. Citizenship." Pacific Historical Review 79, no. 2 (2010): 167-201.
+
+Zitkala-Sa [Gertrude Simmons Bonnin]. "The School Days of an Indian Girl." In American Indian Stories, 47-80. Hayworth Publishing House, 1921.
