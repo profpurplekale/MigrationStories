@@ -102,7 +102,7 @@ Although my father left Mexico as a young adult, his identity today reflects bot
 His story connects to themes discussed by Natalia Molina regarding belonging and citizenship. Mexican immigrants have often faced questions about where they belong despite contributing significantly to American society (Molina 2010). My father's experiences also parallel some of the themes found in Zitkala-Sa's writing about maintaining identity while adapting to new environments. Rather than choosing one identity over another, my father developed a sense of belonging that includes both his Mexican roots and his life in the United States.
 
 
-## What this project taught me 
+## What this project taught me
 This project helped me see my father's migration story from a new perspective. Before conducting the interview, I knew some basic details about his journey, but I did not fully understand the sacrifices, uncertainty, and determination involved. Learning about his experiences made immigration history feel more personal and meaningful. It also helped me understand how individual stories connect to larger historical patterns. Most importantly, the project gave me a greater appreciation for the opportunities and experiences that resulted from his decision to migrate.
 
 {% comment %}
