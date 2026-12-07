@@ -81,7 +81,7 @@ Even faced with these challenges, he also faced many opportunities that would ev
 ## A Symbol of Faith and Protection
 
  {% include essay/figure.html
-  image="image="images/escapular-image.jpg""
+  image="images/escapular-image.jpg""
   alt="Placeholder for an archival photograph"
   caption="A religious scapular carried during migration that symbolized faith, protection, and a connection to family traditions."
 %}
