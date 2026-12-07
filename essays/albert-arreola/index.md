@@ -69,12 +69,13 @@ The feelings of loneliness and hope expressed in the Angel Island Immigration St
 
 {% include essay/audio.html
   file="audio/audio-clip.mp3"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+  caption="Armando Arreola describes the challenges of migrating to the United States. Interview by Alberto Arreola, Albuquerque, November 1, 2026."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+I selected this clip because it captures one of the many challenges that many migrants, like my father face, that sometime may be overlooked.
 
-This sample paragraph describes the journey as a whole. Draw upon your oral history to discuss the personal goals for the family members moving to a different geographic area. Were there personal push (motivations to leave), pull (motivations to move to the destination), or chain migration (family/community connections) factors for migration? What specific opportunities, challenges, disruptions, changes resulted for specific famliy members? How did it meet expectations or require adjustments? Be as specific as you can.  Cite relevant class sources explains how this relates to broader patterns of migration history using  Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+My father’s decision to move to the United States was motivated mainly by personal goals as well as economic uncertainty back home. Deciding to leave at 18 years old, he left in search of better opportunities that were limited in Mexico, opportunities to earn enough money to support himself and his family. Thes limited opportunities were the push factors that moved him towards the decision to leave in search of a better future. The possibility of this better future acted as his pull factor. But leaving home and saying goodbye to the family he left behind was possibly one of the most difficult challenge he had to face. Describing the fear he faced about the uncertainty of ever seeing them again or what future moving to the United States would really bring. 
+Even faced with these challenges, he also faced many opportunities that would eventually change the course of our family history. Finally arriving in Los Angeles, my father relied on the support of other Mexican migrants who had already established themselves in the U.S. helping him out finding work and provided places to stay. These connections show just how important these migrant communities are for newcomers. His experiences also resemble the themes found in the Angel Island poems, where migrants expressed loneliness, uncertainty, and hope for a better future. Despite the sacrifices involved, my father's journey allowed him to build a stable life in the United States while maintaining strong connections to his family and cultural heritage (Angel Island Immigration Station Foundation; Molina 2010).
 
 
 ## A Symbol of Faith and Protection
