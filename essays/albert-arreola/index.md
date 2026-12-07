@@ -23,7 +23,7 @@ summary: "From Mexico to Los Angeles and eventually New Mexico: my father's jour
 # Upload your image into the "images" folder next to this file, then type its file name below.
 lead-image: images/my-image.jpg
 lead-image-alt: "Short description of the image for screen readers"
-lead-image-caption: "Image of my fathers hometown of Namiquipa, adults and children seen walking down the main road"
+lead-image-caption: "Early photograph of Namiquipa, Chihuahua, the hometown of Armando Arreola"
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
@@ -95,7 +95,7 @@ The worn fabric and religious imagery symbolize more than personal belief. They 
 {% include essay/figure.html
   image="images/town-image.jpg"
   alt="Namiquipa, Chihuahua, Mexico"
-  caption="Photograph of Namiquipa, Chihuahua, Mexico, the hometown of Armando Arreola."
+  caption="Modern photograph of Namiquipa, Chihuahua, Mexico, the hometown of Armando Arreola."
 %}
 
 Although my father left Mexico as a young adult, his identity today reflects both his Mexican heritage and his experiences living in the United States. He remains connected to the culture, traditions, and family relationships that shaped his early life while also embracing the opportunities and communities he found in America.
