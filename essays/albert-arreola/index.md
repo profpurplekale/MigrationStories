@@ -81,8 +81,8 @@ Even faced with these challenges, he also faced many opportunities that would ev
 ## A Symbol of Faith and Protection
 
  {% include essay/figure.html
-  image="![/essays/images/escapular-image.jpg](images/escapular-image.jpg)"
-  alt="Placeholder for an archival photograph"
+  image="images/escapular-image.jpg"
+  alt="Religious scapular carried during migration"
   caption="A religious scapular carried during migration that symbolized faith, protection, and a connection to family traditions."
 %}
 
@@ -93,9 +93,9 @@ The worn fabric and religious imagery symbolize more than personal belief. They 
 ## Identity, Belonging, and Home
 
 {% include essay/figure.html
-  image="![/essays//images/town-image.jpg](images/town-image.jpg)"
-  alt="Placeholder for an archival photograph"
-  caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
+  image="images/town-image.jpg"
+  alt="Namiquipa, Chihuahua, Mexico"
+  caption="Photograph of Namiquipa, Chihuahua, Mexico, the hometown of Armando Arreola."
 %}
 
 Although my father left Mexico as a young adult, his identity today reflects both his Mexican heritage and his experiences living in the United States. He remains connected to the culture, traditions, and family relationships that shaped his early life while also embracing the opportunities and communities he found in America.
