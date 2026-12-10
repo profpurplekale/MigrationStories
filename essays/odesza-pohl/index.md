@@ -22,8 +22,8 @@ summary: "Examination of my famly migration history and how it relates to migrat
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
 lead-image: images/placeholder.svg
-lead-image-alt: "Short description of the image for screen readers"
-lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
+lead-image-alt: This is a painting of the departure of the Mayflower from Putney, England in 1620. This is the ship that carried my ancestor to America. 
+lead-image-caption: This is a painting of the departure of the Mayflower from Putney, England in 1620. This is the ship that carried my ancestor to America. 
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
@@ -79,7 +79,7 @@ My ancestor faced many challenges after arriving in the U.S., particularly becau
  {% include essay/figure.html
   image="images/Mayflower_in_Plymouth_Harbor,_by_William_Halsall.jpg"
   alt="Placeholder for a photograph of an important object or place"
-  caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
+  caption="Mayflower in Plymouth Harbor by Wiliam Halsall"
 %}
 
  The Mayflower is a significant object in my family’s migration story. The ship carried my ancestor from England to Massachusetts. The Mayflower was one of two ships that the Separatists planned to use to establish new colonies in America. The Speedwell, the Separatists’ other boat, leaked so badly that it was forced to return to England while the Mayflower sailed on. ¹ The Mayflower represents the difficult journey my ancestor embarked on in search of religious freedom. William Bradford’s Of Plymouth Plantation also describes the hardships the passengers faced after arriving, including having no established dwellings or communities to welcome them. ² The Mayflower is also a reminder of the beginning of my family’s history in America and the sacrifices made to get here. The Mayflower eventually returned to England after spending the winter in America and was eventually dismantled into timber but remains an important symbol in my family history.  
