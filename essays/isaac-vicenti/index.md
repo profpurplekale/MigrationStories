@@ -84,7 +84,7 @@ When Kristie moved to Utah, her father offered crucial advice: stay grounded in 
 
  Surrounded by an unfamiliar environment in Utah, Kristie found deep comfort in tactile, sensory connections to her homeland and ancestors. When feelings of isolation overwhelmed her, she went running along Utah riverbeds, sitting against trees, touching the rough bark, and smelling the Southwestern soil. In these quiet moments outdoors, she spoke directly to her ancestors, drawing on Zuni teachings that nature is alive with ancestral presence. Sensory experiences of food also played a vital role in preserving her cultural identity. Preparing native meals with warm homemade tortillas and seasoned steak meat provided a sensory bridge to Zuni Pueblo, evoking feelings of comfort, family warmth, and cultural pride. This practice of carrying sacred geography and emotional solace across forced regional borders connects to Linda Hogan's (2014) poetry on Indigenous removal, \*Trail of Tears: Our Removal\*, which explores how Native peoples maintain spiritual memory and sacred connections to the land even when displaced across state and institutional boundaries.
 
-## Subheader 4: 4-8 words Identity and Place in Society
+## Subheader 4: Dual Identity and Indigenous Belonging Across Borders
 
 {% include essay/figure.html
   image="/essays/template/images/placeholder.svg"
