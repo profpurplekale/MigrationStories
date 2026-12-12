@@ -74,7 +74,7 @@ In this 44-second oral history clip, Kristie Cellicion explains how she coped wi
 When Kristie moved to Utah, her father offered crucial advice: stay grounded in her Zuni roots while respecting the host family's household. To navigate her new surroundings, Kristie engaged in a "dual faith" strategy. She sang in the local LDS church choir and participated in family activities out of respect for her Mormon foster parents, while privately preserving her Zuni prayers, traditional beliefs, and ancestral connection. Furthermore, when it was her turn to cook dinner for her foster family, she introduced them to native Zuni meals—such as homemade tortillas and steak chubs—which helped bridge cultural divides and fostered mutual understanding. This strategic adaptation parallels historical examples in U.S. immigration history, such as the \*Laws of the Praying Town Indians\* (1640s–1670s), where 17th-century Algonquian communities outwardly adopted colonial Christian structures while strategically preserving internal tribal governance, family bonds, and Native identity (Wilkins 2009). 
 
 
-## Subheader 3:  Meaningful object, song, food 
+## Subheader 3:  Ancestral Nature Connection and Traditional Cooking
 
  {% include essay/figure.html
   image="/essays/template/images/placeholder.svg"
