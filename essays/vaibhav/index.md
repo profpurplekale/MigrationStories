@@ -10,11 +10,11 @@ layout: essay
 title:  "Finding a Second Home Without Losing the First"
 
 # Your name and course (shown under the title)
-student: "vaibhav A."
+student: "Vaibhav A."
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
-kicker: "Hyderbad to Albuquerque"
+kicker: "Hyderabad to Albuquerque"
 
 # One sentence that appears on the home page card and under the title
 summary: "An Indian international student's journey through education, family connections, cultural identity, and belonging."
@@ -53,7 +53,7 @@ Ankit's migration story from India to the U.S. can be understood in the context 
 
 When conducting the interview with him, Ankit told me about the competition that characterized the Indian education system, especially for engineering disciplines. Instead of proceeding through such an educational path in his own country, he turned to American universities as an alternative option (Devarpalli 2026). Wadhwa (2016) studies how international educational opportunities and push-pull factors impact the migration decisions of Indian students.
 
-The things ankit said  can be compared with Sonia Nazario's Enrique's Journey, which we discussed in class. Even though they have very different backgrounds and motivations to move across places, both of their journeys show how opportunities and conditions beyond national borders affect individuals' decisions to migrate.
+Ankit’s experiences could be compared to those of Sonia Nazario’s Enrique’s Journey that we have read in class. Although they come from totally different environments and have their own reasons, their experiences illustrate the impact of external forces on one’s decision to migrate (Nazario 2002).
 
 
 ##  A journey supported by family
@@ -69,8 +69,8 @@ The things ankit said  can be compared with Sonia Nazario's Enrique's Journey, w
 {% endcomment %}
 
 {% include essay/audio.html
-  file="audio/sample-clip.wav"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+  file="audio/ankit-interview.mp3"
+  caption="Ankit discusses friendship, belonging, and cooking Indian food to feel at home. Interview by Vaibhav Annapragada, Albuquerque, November 3, 2026."
 %}
 
 Migration to the United States involved support from his family. Ankit explained that it was his mother who made the initial suggestion for higher education in America. His elder brother had migrated to America for his bachelor degree studies way back in 2016. His father agreed to Ankit's choice and provided support to his mother's decision that Ankit would be able to make it in a new country.
@@ -106,6 +106,8 @@ The journey of Ankit is a good example of how an international student can build
 
 The journey of Ankit can be linked to the issue of transnational belonging discussed by Abu El-Haj (2015). According to her findings, the idea that immigrants need to develop a sense of belonging only to one country is not valid when applied to Palestinian American youth. But the cases of Palestinian American youth and Ankit's journey are very different, this proves that people can have connections with several countries, traditions and cultures at once.
 
+Mudambi (2025) examines how Indian Americans create and navigate their cultural identity and belonging in American culture. This research is relevant to Ankit's case because he feels a sense of belonging within the U.S., even though he stays connected to his Indian culture via cuisine, festivals, and other aspects of culture.
+
 During the interview, I also discussed the Jewish family from Anzia Yezierska's "Children of Loneliness" (Yezierska 1923). Ankit believed that people should experience different cultures without leaving their roots behind (Devarpalli 2026, 17:22)
 
 ## What This Journey Taught Me
@@ -123,6 +125,7 @@ Ankit's point that “Unm is my second home” hit me hard. Now that I reflect b
 ### Primary sources
 
 Devarpalli, Ankit. 2026. Oral history interview by Vaibhav Annapragada. November 3, 2026.
+
 Yezierska, Anzia. 1923. "Children of Loneliness." In *Children of Loneliness*. Cassell and Company.
 
 ### Secondary sources
