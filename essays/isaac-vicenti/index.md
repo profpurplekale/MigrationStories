@@ -23,7 +23,7 @@ summary: "An oral history of Kristie Cellicion's relocation from Zuni Pueblo to 
 # Upload your image into the "images" folder next to this file, then type its file name below.
 lead-image: images/immigrationn.jpeg
 lead-image-alt: "Picture of Dowa: yallanne mountain (corn mountain)"
-lead-image-caption: ""Photo by Kristie Cellicion." Kristie Cellicion collection."
+lead-image-caption: "Photo by Kristie Cellicion. Kristie Cellicion collection."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
