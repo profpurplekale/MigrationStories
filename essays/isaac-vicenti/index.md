@@ -7,7 +7,7 @@
 layout: essay
 
 # Title of your project
-title: Zuni Migration
+title: Zuni Migration: Oral History and Indigenous Resilience
 
 # Your name and course (shown under the title)
 student: Isaac Vicenti
