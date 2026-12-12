@@ -47,7 +47,7 @@ lead-image-caption: "Photo by Kristie Cellicion. Kristie Cellicion collection."
 
 This project explores the oral history of Christy Solicion (Kristie Cellicion), a Zuni woman who relocated to Utah in 1988 through the LDS Indian Student Placement Program. Facing racial prejudice away from home, Christy adapted by practicing a dual faith—combining Mormon traditions with Zuni spiritual practices—and finding emotional solace through running along Utah riverbeds and praying to her ancestors. Connecting her personal journey to class readings by Zitkala-Ša, the 1640s Laws of the Praying Town Indians, and Linda Hogan, this project highlights how Indigenous migrants preserve cultural identity and resilience across geographic and institutional borders.
 
-## Subheader 1: The Journey Historical context and impacts (4-8 words)
+## Subheader 1: Institutional Relocation and Prejudiced Environments
 
 This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
