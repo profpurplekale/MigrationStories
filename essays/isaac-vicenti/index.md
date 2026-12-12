@@ -94,7 +94,7 @@ When Kristie moved to Utah, her father offered crucial advice: stay grounded in 
 
 Throughout her journey, Kristie identified fundamentally as a Zuni woman, a devoted mother, and a resilient survivor of institutional placement. While living in Utah, she navigated a multihyphenate existence, balancing her Indigenous identity with her temporary role within a white Mormon household. For Kristie, "home" remained firmly anchored in Zuni Pueblo—its sacred landscape, ceremonial traditions, and close-knit clan connections. Her experience of living in the "big world" away from Zuni shaped how she raised her own children, instilling in them deep respect for all cultural backgrounds so they would never suffer the same culture shock she endured. Kristie's narrative connects to broader themes of immigrant and Indigenous identity discussed in class, such as Gwendolyn B. Bennett's (1924) \*To Usward\* and Claude McKay's (1919) \*If We Must Die\*, which articulate how marginalized communities assert self-worth, cultural pride, and human dignity in the face of prejudice and institutional control.
 
-## Subheader 5: What this project taught me 
+## Subheader 5: Reflections on Family, Resilience, and US History
 
 This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
 
