@@ -7,23 +7,23 @@
 layout: essay
 
 # Title of your project
-title: "Template: Your Family Migration Story"
+title: "Template: Finding a Second Home Without Losing the First"
 
 # Your name and course (shown under the title)
-student: vaibhav annapragada
+student: vaibhav. A
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
-kicker: "Place to Place"
+kicker: "Hyderbad to Albuquerque"
 
 # One sentence that appears on the home page card and under the title
-summary: "One sentence that tells readers what your family's migration story is about."
+summary: "An Indian international student's journey through education, family connections, cultural identity, and belonging."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: images/placeholder.svg
-lead-image-alt: "Short description of the image for screen readers"
-lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
+lead-image: images/vaibhav-hyderabad.jpg
+lead-image-alt: "Pictures of Hyderabad and it's culture"
+lead-image-caption: Hyderabad, India, Ankit's native place. This collage shows the culture that Ankit brought with him to the US. Source: The Hosteller."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
@@ -45,14 +45,18 @@ lead-image-caption: "What the image shows, who is in it, and the source. Example
   ============================================================
 {% endcomment %}
 
-This is a sample introduction. In a finished essay, this paragraph introduces readers to your family migration story:  naming who they are and their relationship to the student, why they moved, where they moved from and where they settled.It names the people and places and gives just enough background to make readers curious. A student would write about 100 to 120 words here. 
+Ankit Devarpalli is my friend who moved from Hyderabad, India, to the United States in 2024 at the age of 18 for higher studies. The factors that affected him were the competition in India's education system, the educational opportunities in America, and the support from his family members. This case study highlights the modern trend of Indian educational migration, which has been shaped since 1965. The three major themes in this project include globalization, family ties, and culture. Ankit's experiences highlight how international students can deal with cultural and academic challenges and feel at home in another country without forgetting their native country.
 
-## Subheader 1: The Journey Historical context and impacts (4-8 words)
+## The Journey to American education
 
-This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+Ankit's migration story from India to the U.S. can be understood in the context of Indian migration and the globalization of education. Immigration reforms in 1965 marked a key moment in the history of Indian migration to the United States. Indian educational migration also helped to shape the Indian diaspora in the United States (Thomas 2019).
+
+When conducting the interview with him, Ankit told me about the competition that characterized the Indian education system, especially for engineering disciplines. Instead of proceeding through such an educational path in his own country, he turned to American universities as an alternative option (Devarpalli 2026). Wadhwa (2016) studies how international educational opportunities and push-pull factors impact the migration decisions of Indian students.
+
+The things ankit said  can be compared with Sonia Nazario's Enrique's Journey, which we discussed in class. Even though they have very different backgrounds and motivations to move across places, both of their journeys show how opportunities and conditions beyond national borders affect individuals' decisions to migrate.
 
 
-## Subheader 2: Personal context and impact on family (4-8 words)
+##  A journey supported by family
 
 {% comment %}
   AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
@@ -69,12 +73,14 @@ This section draws upon secondary sources and class materials to explain how the
   caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+Migration to the United States involved support from his family. Ankit explained that it was his mother who made the initial suggestion for higher education in America. His elder brother had migrated to America for his bachelor degree studies way back in 2016. His father agreed to Ankit's choice and provided support to his mother's decision that Ankit would be able to make it in a new country.
 
-This sample paragraph describes the journey as a whole. Draw upon your oral history to discuss the personal goals for the family members moving to a different geographic area. Were there personal push (motivations to leave), pull (motivations to move to the destination), or chain migration (family/community connections) factors for migration? What specific opportunities, challenges, disruptions, changes resulted for specific famliy members? How did it meet expectations or require adjustments? Be as specific as you can.  Cite relevant class sources explains how this relates to broader patterns of migration history using  Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+It was hard for the parents to send their son away despite them supporting him emotionally. Ankit told us about his last week in India during which his parents would spend more time with him before crying while parting on the day of departure (Devarpalli 2026).
+
+We can connect Ankit's experience with the migration theory of chain migration discussed in the lecture (Leong 2026). Although the motive for migration was different in his case, but still the migration of his brother influenced his decision as well. Besides this, Galang's "Talk to Me Milagros" would provide another view of migration (Galang 1996).
 
 
-## Subheader 3:  Meaningful object, song, food 
+## Food that migrated with me
 
  {% include essay/figure.html
   image="/essays/template/images/placeholder.svg"
@@ -82,9 +88,13 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
   caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
 %}
 
- This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+According to Ankit, the fact that food is not only something that he likes to eat. Food helps him to feel close to his childhood, family, and Indian culture.  Food is one of the most important elements in Ankit's ties to his home. During the interview, Ankit talked about his love for Hyderabadi biryani and remembered how his mother prepared variety  dishes and sweets for him. One of his worries before moving to America was the adaptation to different food culture.
 
-## Subheader 4: 4-8 words Identity and Place in Society
+Despite moving to the United States, Ankit still cooks Indian food using the same recipes that he used at home. One of the most interesting statements that Ankit made during the interview is the following one: "this food also migrated with me" (Devarpalli 2026). The statement shows that migration is not only the movement of people but also the movement of cultural traditions.
+
+Cooking traditional food helps Ankit to feel comfortable and keep the connection with Hyderabad. Ankit's story tell us that adaptation to a new place or community does not mean that we should lose our cultural identity. Food can become a bridge between an immigrant's past and present. My personal favourite is a dessert called Rasmalai and Mutton Biriyani.
+
+## Finding a Second Home
 
 {% include essay/figure.html
   image="/essays/template/images/placeholder.svg"
@@ -92,12 +102,15 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
-This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+The journey of Ankit is a good example of how an international student can build a sense of belonging in a new country without having to give up his cultural background. During the interview with Ankit, he talked about how his roommates and friends assisted him to get used to the life in America. Additionally, Ankit told me that participating in many of the activities like the Indian Student Association and Hindu YUVA made him feel close to his roots (Devarpalli 2026).
 
+The journey of Ankit can be linked to the issue of transnational belonging discussed by Abu El-Haj (2015). According to her findings, the idea that immigrants need to develop a sense of belonging only to one country is not valid when applied to Palestinian American youth. But the cases of Palestinian American youth and Ankit's journey are very different, this proves that people can have connections with several countries, traditions and cultures at once.
 
-## Subheader 5: What this project taught me 
+During the interview, I also discussed the Jewish family from Anzia Yezierska's "Children of Loneliness" (Yezierska 1923). Ankit believed that people should experience different cultures without leaving their roots behind (Devarpalli 2026, 17:22)
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+## Subheader 5: What This Journey Taught Me
+
+Ankit's point that “Unm is my second home” hit me hard. Now that I reflect back on it, yes he was right and so are you, I never thought before that yes Unm is home too. Since being an Indian international student like you, I felt connected to him on many accounts in the project. Through this exercise, I learned that migration is not only about changing countries but forming connections without forgetting our roots.
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
@@ -109,8 +122,21 @@ This concluding section addresses your experience of doing this project. What di
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+Devarpalli, Ankit. 2026. Oral history interview by Vaibhav Annapragada. November 3, 2026.
+Yezierska, Anzia. 1923. "Children of Loneliness." In *Children of Loneliness*. Cassell and Company.
 
 ### Secondary sources
 
-List the articles, books, and class readings you cited, in Chicago style.
+Abu El-Haj, Thea Renda. 2015. *Unsettled Belonging: Educating Palestinian American Youth After 9/11*. University of Chicago Press.
+
+Galang, M. Evelina. 1996. "Talk to Me Milagros." In *Her Wild American Self*. Coffee House Press.
+
+Leong, Karen. 2026. "Brain Drains." Slide set, course lecture, U.S. Immigration History, University of New Mexico.
+
+Mudambi, Anjana. 2025. "Constructing Diasporic Spaces of Racial Belonging: (Re-)Negotiating Boundaries of Cultural Identity in Indian American Discourses About Kamala Harris." *Western Journal of Communication* 89 (5): 826-846.
+
+Nazario, Sonia. 2002. "Enrique's Journey." *Los Angeles Times*, September 29 - October 7.
+
+Thomas, Susan. 2019. "Student Migrants and the Diasporic Imagination: Educational Migration, Nationhood, and the Making of Indian Diaspora in the United States." *Interventions* 21 (2): 255-272.
+
+Wadhwa, Rashim. 2016. "Students on Move: Understanding Decision-making Process and Destination Choice of Indian Students." *Higher Education for the Future* 3 (1): 54-75.
