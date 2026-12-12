@@ -21,8 +21,8 @@ summary: "An Indian international student's journey through education, family co
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: images/vaibhav-hyderabad.jpg
-lead-image-alt: "Pictures of Hyderabad and it's culture"
+lead-image: "images/hyderbad culture 1.jpg"
+lead-image-alt: "Pictures of Hyderabad and its culture"
 lead-image-caption: "Hyderabad, India, Ankit's native place. This collage shows the culture that Ankit brought with him to the US. Source: The Hosteller."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
@@ -82,10 +82,10 @@ We can connect Ankit's experience with the migration theory of chain migration d
 
 ## Food that migrated with me
 
- {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
-  alt="Placeholder for a photograph of an important object or place"
-  caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
+% include essay/figure.html
+  image="/essays/vaibhav/images/ankit.jpg"
+  alt="Photograph of Ankit Devarpalli"
+  caption="Ankit Devarpalli, an Indian international student who maintains his connection with Hyderabad through food and cultural traditions. Courtesy of Ankit Devarpalli."
 %}
 
 According to Ankit, the fact that food is not only something that he likes to eat. Food helps him to feel close to his childhood, family, and Indian culture.  Food is one of the most important elements in Ankit's ties to his home. During the interview, Ankit talked about his love for Hyderabadi biryani and remembered how his mother prepared variety  dishes and sweets for him. One of his worries before moving to America was the adaptation to different food culture.
@@ -97,9 +97,9 @@ Cooking traditional food helps Ankit to feel comfortable and keep the connection
 ## Finding a Second Home
 
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
-  alt="Placeholder for an archival photograph"
-  caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
+  image="/essays/vaibhav/images/me and ankit.jpg"
+  alt="Vaibhav and Ankit together"
+  caption="Ankit and Vaibhav, two Indian international students building friendships and a sense of belonging in the United States. Personal photograph."
 %}
 
 The journey of Ankit is a good example of how an international student can build a sense of belonging in a new country without having to give up his cultural background. During the interview with Ankit, he talked about how his roommates and friends assisted him to get used to the life in America. Additionally, Ankit told me that participating in many of the activities like the Indian Student Association and Hindu YUVA made him feel close to his roots (Devarpalli 2026).
