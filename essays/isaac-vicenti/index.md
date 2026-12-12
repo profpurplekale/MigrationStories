@@ -65,7 +65,7 @@ This section draws upon secondary sources and class materials to explain how Kri
 {% endcomment %}
 
 {% include essay/audio.html
-  file="audio/sample-clip.wav"
+  file="audio/story.mp3"
   caption="Kristie Cellicion describes connecting with nature and praying to ancestors along Utah riverbeds to overcome isolation. Interview by Isaac Vicenti, Zuni, NM, November 4, 2026."
 %}
 
