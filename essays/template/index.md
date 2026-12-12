@@ -14,10 +14,10 @@ student: "Your Name"
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
-kicker: "Place to Place"
+kicker: "Zuni to Utah"
 
 # One sentence that appears on the home page card and under the title
-summary: "One sentence that tells readers what your family's migration story is about."
+summary: "An oral history of Kristie Cellicion's relocation from Zuni Pueblo to Utah through the LDS Placement Program, exploring dual faith, environmental solace, and cultural resilience."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
