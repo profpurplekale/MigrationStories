@@ -66,7 +66,7 @@ This section draws upon secondary sources and class materials to explain how Kri
 
 {% include essay/audio.html
   file="audio/sample-clip.wav"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+  caption="Kristie Cellicion describes connecting with nature and praying to ancestors along Utah riverbeds to overcome isolation. Interview by Isaac Vicenti, Zuni, NM, November 4, 2026."
 %}
 
 Use a sentence or two to introduce the clip and explain why you chose it.
