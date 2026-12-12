@@ -109,8 +109,8 @@ This concluding section addresses your experience of doing this project. What di
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+Cellicion, Kristie. Family photograph. Copy of photograph. Kristie Cellicion's personal collection, Nov 4 2026\. Cellicion, Kristie. Oral history interview. Interviewed by Isaac Vicenti. Zuni, NM, November 4, 2026.
 
 ### Secondary sources
 
-List the articles, books, and class readings you cited, in Chicago style.
+Bennett, Gwendolyn B. 1924\. "To Usward." \*Survey Graphic\* 4 (6): 656\. Hogan, Linda. 2014\. "Trail of Tears: Our Removal." In \*Dark. Sweet.: New &amp; Selected Poems\*. Minneapolis: Coffee House Press. Laws of the Praying Town Indians (1640s–1670s). 2009\. In \*Documents of Native American Political Development: 1500s to 1933\*, edited by David E. Wilkins, 18–24\. New York: Oxford University Press. McKay, Claude. 1919\. "If We Must Die." \*The Liberator\* 2 (7): 21\. Patterson, Florence M. 1928\. \*Testimony on Indian Conditions\*. U.S. Senate Subcommittee on Indian Affairs, Part 3, pp. 933–942\. Wilkins, David E., ed. 2009\. \*Documents of Native American Political Development: 1500s to 1933\*. New York: Oxford University Press. Zitkala-Ša (Gertrude Simmons Bonnin). 1900\. "The School Days of an Indian Girl." \*The Atlantic Monthly\* 85 (508): 185–194.
