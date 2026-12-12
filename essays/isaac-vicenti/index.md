@@ -69,7 +69,7 @@ This section draws upon secondary sources and class materials to explain how Kri
   caption="Kristie Cellicion describes connecting with nature and praying to ancestors along Utah riverbeds to overcome isolation. Interview by Isaac Vicenti, Zuni, NM, November 4, 2026."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+In this 44-second oral history clip, Kristie Cellicion explains how she coped with culture shock and loneliness in Utah by running along outdoor riverbeds and praying directly to her ancestors through nature. This excerpt was chosen because it powerfully illustrates her spiritual grounding and resilience as an Indigenous migrant living in a white-dominated host environment.
 
 This sample paragraph describes the journey as a whole. Draw upon your oral history to discuss the personal goals for the family members moving to a different geographic area. Were there personal push (motivations to leave), pull (motivations to move to the destination), or chain migration (family/community connections) factors for migration? What specific opportunities, challenges, disruptions, changes resulted for specific famliy members? How did it meet expectations or require adjustments? Be as specific as you can.  Cite relevant class sources explains how this relates to broader patterns of migration history using  Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
