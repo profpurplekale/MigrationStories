@@ -7,10 +7,10 @@
 layout: essay
 
 # Title of your project
-title: "Template: Finding a Second Home Without Losing the First"
+title:  "Finding a Second Home Without Losing the First"
 
 # Your name and course (shown under the title)
-student: vaibhav. A
+student: "vaibhav. A"
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
@@ -23,7 +23,7 @@ summary: "An Indian international student's journey through education, family co
 # Upload your image into the "images" folder next to this file, then type its file name below.
 lead-image: images/vaibhav-hyderabad.jpg
 lead-image-alt: "Pictures of Hyderabad and it's culture"
-lead-image-caption: Hyderabad, India, Ankit's native place. This collage shows the culture that Ankit brought with him to the US. Source: The Hosteller."
+lead-image-caption: "Hyderabad, India, Ankit's native place. This collage shows the culture that Ankit brought with him to the US. Source: The Hosteller."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
