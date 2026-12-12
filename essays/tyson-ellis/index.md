@@ -22,8 +22,8 @@ summary: "What it means to lose one's ancestry."
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
 lead-image: images/tellis-ellis-island.jpg
-lead-image-alt: "Short description of the image for screen readers"
-lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
+lead-image-alt: "Picture of Ellis Island in the early 20th, century"
+lead-image-caption: "Ellis Island hall in the early 20th century, New York. Courtesy of the Statue of Liberty and Ellis Island Foundation."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
@@ -45,9 +45,9 @@ lead-image-caption: "What the image shows, who is in it, and the source. Example
   ============================================================
 {% endcomment %}
 
-This is a sample introduction. In a finished essay, this paragraph introduces readers to your family migration story:  naming who they are and their relationship to the student, why they moved, where they moved from and where they settled.It names the people and places and gives just enough background to make readers curious. A student would write about 100 to 120 words here. 
+The migration story of my family is a complicated one. Not because the story has twists and turns like a movie, but because of the simple fact that much as been lost. Ultimately, little is actually known about them. They emigrated from Hungary, had the last name Kocsis, and lived in a Hungarian enclave within New York City for a time. This particular story is not unique, there are countless families who can claim a similar one. However, what I hope to highlight is both the lives of the average Hungarian immigrant, and how the lack of knowledge can separate someone from their own history. 
 
-## Subheader 1: The Journey Historical context and impacts (4-8 words)
+## Subheader 1: Historical Context and Information
 
 This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
@@ -65,7 +65,7 @@ This section draws upon secondary sources and class materials to explain how the
 {% endcomment %}
 
 {% include essay/audio.html
-  file="audio/sample-clip.wav"
+  file="audio/tellis-interview.mp3"
   caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
 %}
 
