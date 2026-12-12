@@ -64,8 +64,8 @@ My grandmother leaving to boarding school with her twin sister is a story most n
 {% endcomment %}
 
 {% include essay/audio.html
-  file="audio/sample-clip.wav"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+  file="audio/learningenglish.mp3"
+  caption="10-25 words: Lorraine Wilson, describing the langauge difference when entering school, Interview by Maiyah King, Albuquerque, New Mexico, November 5th, 2026."
 %}
 
 I chose this audio clip because my grandmother remembers how they spoke zero english when they arrived at school.
@@ -76,7 +76,7 @@ When my grandmother and her sister left for boarding school they were about 6. T
 ## The people remember
 
  {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="/essays/template/images/Chiyaan.jpeg"
   alt="Placeholder for a photograph of an important object or place"
   caption="Here is a photo of Navajo women cooking. My grandmother found a lot of comfort in her mothers cooking and being around her family."
 %}
@@ -85,7 +85,7 @@ When my grandmother and her sister left for boarding school they were about 6. T
 
 ## Native American in America
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="/essays/template/images/Lorraine.jpg"
   alt="Placeholder for an archival photograph"
   caption="My grandmother in her teenage-young adult years. A drawing of her mother in the left corner."
 %}
