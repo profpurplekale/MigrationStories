@@ -47,12 +47,12 @@ lead-image-caption: "Photo by Kristie Cellicion. Kristie Cellicion collection."
 
 This project explores the oral history of Christy Solicion (Kristie Cellicion), a Zuni woman who relocated to Utah in 1988 through the LDS Indian Student Placement Program. Facing racial prejudice away from home, Christy adapted by practicing a dual faith—combining Mormon traditions with Zuni spiritual practices—and finding emotional solace through running along Utah riverbeds and praying to her ancestors. Connecting her personal journey to class readings by Zitkala-Ša, the 1640s Laws of the Praying Town Indians, and Linda Hogan, this project highlights how Indigenous migrants preserve cultural identity and resilience across geographic and institutional borders.
 
-## Subheader 1: Institutional Relocation and Prejudiced Environments
+## Institutional Relocation and Prejudiced Environments
 
 This section draws upon secondary sources and class materials to explain how Kristie Cellicion's migration journey relates to the wider history of Native American institutional placement and migration. In 1988, at age thirteen, Kristie relocated from Zuni Pueblo, New Mexico, to Utah under the auspices of the LDS Indian Student Placement Program. Broader historical, political, and socio-economic factors—specifically federal assimilation policies, church-sponsored placement initiatives, and regional economic disparities—encouraged government and religious institutions to relocate Indigenous youth into white foster households. Upon arriving in Utah, Kristie experienced severe culture shock and heightened racial prejudice from white peers at school, who mocked her Native background and made derogatory comments. This experience connects directly to class readings on institutional displacement, such as Zitkala-Ša's (1900) account of emotional isolation and forced cultural stripping in \*The School Days of an Indian Girl\*, as well as Florence M. Patterson's (1928) U.S. Senate hearing testimony documenting the harsh institutional conditions imposed on Native children in government and mission programs. 
 
 
-## Subheader 2: Dual Faith and Strategic Cultural Adaptation
+## Dual Faith and Strategic Cultural Adaptation
 
 {% comment %}
   AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
@@ -74,7 +74,7 @@ In this 44-second oral history clip, Kristie Cellicion explains how she coped wi
 When Kristie moved to Utah, her father offered crucial advice: stay grounded in her Zuni roots while respecting the host family's household. To navigate her new surroundings, Kristie engaged in a "dual faith" strategy. She sang in the local LDS church choir and participated in family activities out of respect for her Mormon foster parents, while privately preserving her Zuni prayers, traditional beliefs, and ancestral connection. Furthermore, when it was her turn to cook dinner for her foster family, she introduced them to native Zuni meals—such as homemade tortillas and steak chubs—which helped bridge cultural divides and fostered mutual understanding. This strategic adaptation parallels historical examples in U.S. immigration history, such as the \*Laws of the Praying Town Indians\* (1640s–1670s), where 17th-century Algonquian communities outwardly adopted colonial Christian structures while strategically preserving internal tribal governance, family bonds, and Native identity (Wilkins 2009). 
 
 
-## Subheader 3:  Ancestral Nature Connection and Traditional Cooking
+## Ancestral Nature Connection and Traditional Cooking
 
  {% include essay/figure.html
   image="images/immigartttion.jpeg"
@@ -84,7 +84,7 @@ When Kristie moved to Utah, her father offered crucial advice: stay grounded in 
 
  Surrounded by an unfamiliar environment in Utah, Kristie found deep comfort in tactile, sensory connections to her homeland and ancestors. When feelings of isolation overwhelmed her, she went running along Utah riverbeds, sitting against trees, touching the rough bark, and smelling the Southwestern soil. In these quiet moments outdoors, she spoke directly to her ancestors, drawing on Zuni teachings that nature is alive with ancestral presence. Sensory experiences of food also played a vital role in preserving her cultural identity. Preparing native meals with warm homemade tortillas and seasoned steak meat provided a sensory bridge to Zuni Pueblo, evoking feelings of comfort, family warmth, and cultural pride. This practice of carrying sacred geography and emotional solace across forced regional borders connects to Linda Hogan's (2014) poetry on Indigenous removal, \*Trail of Tears: Our Removal\*, which explores how Native peoples maintain spiritual memory and sacred connections to the land even when displaced across state and institutional boundaries.
 
-## Subheader 4: Dual Identity and Indigenous Belonging Across Borders
+## Dual Identity and Indigenous Belonging Across Borders
 
 {% include essay/figure.html
   image="images/immigration.jpeg"
@@ -94,7 +94,7 @@ When Kristie moved to Utah, her father offered crucial advice: stay grounded in 
 
 Throughout her journey, Kristie identified fundamentally as a Zuni woman, a devoted mother, and a resilient survivor of institutional placement. While living in Utah, she navigated a multihyphenate existence, balancing her Indigenous identity with her temporary role within a white Mormon household. For Kristie, "home" remained firmly anchored in Zuni Pueblo—its sacred landscape, ceremonial traditions, and close-knit clan connections. Her experience of living in the "big world" away from Zuni shaped how she raised her own children, instilling in them deep respect for all cultural backgrounds so they would never suffer the same culture shock she endured. Kristie's narrative connects to broader themes of immigrant and Indigenous identity discussed in class, such as Gwendolyn B. Bennett's (1924) \*To Usward\* and Claude McKay's (1919) \*If We Must Die\*, which articulate how marginalized communities assert self-worth, cultural pride, and human dignity in the face of prejudice and institutional control.
 
-## Subheader 5: Reflections on Family, Resilience, and US History
+## Reflections on Family, Resilience, and US History
 
 This project taught me the profound strength and resilience my mother possessed as a young Zuni girl navigating a white-dominated institution in Utah. Interviewing her deepened my appreciation for our family's migration history and showed me how cultural traditions are preserved across generations. It transformed my understanding of U.S. history by revealing how Indigenous youth survived institutional placement policies through quiet dignity, dual faith, and ancestral connection, reinforcing the importance of honoring diverse cultural experiences in American society.
 
