@@ -52,7 +52,7 @@ This project explores the oral history of Christy Solicion (Kristie Cellicion), 
 This section draws upon secondary sources and class materials to explain how Kristie Cellicion's migration journey relates to the wider history of Native American institutional placement and migration. In 1988, at age thirteen, Kristie relocated from Zuni Pueblo, New Mexico, to Utah under the auspices of the LDS Indian Student Placement Program. Broader historical, political, and socio-economic factors—specifically federal assimilation policies, church-sponsored placement initiatives, and regional economic disparities—encouraged government and religious institutions to relocate Indigenous youth into white foster households. Upon arriving in Utah, Kristie experienced severe culture shock and heightened racial prejudice from white peers at school, who mocked her Native background and made derogatory comments. This experience connects directly to class readings on institutional displacement, such as Zitkala-Ša's (1900) account of emotional isolation and forced cultural stripping in \*The School Days of an Indian Girl\*, as well as Florence M. Patterson's (1928) U.S. Senate hearing testimony documenting the harsh institutional conditions imposed on Native children in government and mission programs. 
 
 
-## Subheader 2: Personal context and impact on family (4-8 words)
+## Subheader 2: Dual Faith and Strategic Cultural Adaptation
 
 {% comment %}
   AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
