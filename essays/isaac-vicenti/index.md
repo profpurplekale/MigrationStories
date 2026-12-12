@@ -96,12 +96,12 @@ Throughout her journey, Kristie identified fundamentally as a Zuni woman, a devo
 
 ## Subheader 5: Reflections on Family, Resilience, and US History
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+This project taught me the profound strength and resilience my mother possessed as a young Zuni girl navigating a white-dominated institution in Utah. Interviewing her deepened my appreciation for our family's migration history and showed me how cultural traditions are preserved across generations. It transformed my understanding of U.S. history by revealing how Indigenous youth survived institutional placement policies through quiet dignity, dual faith, and ancestral connection, reinforcing the importance of honoring diverse cultural experiences in American society.
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
 
-  {% include typography/pullquote.html text="\"A short, powerful line from your interview.\"" %}
+  {% include typography/pullquote.html text="\"When I ran out in Utah... I connected with nature. I sat and I talked to my ancestors, because that's how we were raised—to connect with nature through your ancestors.\"" %}
 {% endcomment %}
 
 ## References
