@@ -87,9 +87,9 @@ When Kristie moved to Utah, her father offered crucial advice: stay grounded in 
 ## Subheader 4: Dual Identity and Indigenous Belonging Across Borders
 
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="images/immigration.jpeg"
   alt="Placeholder for an archival photograph"
-  caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
+  caption="Picture of Dowa: yallanne mountain (corn mountain) Photo by Kristie Cellicion. Kristie Cellicion collection."
 %}
 
 Throughout her journey, Kristie identified fundamentally as a Zuni woman, a devoted mother, and a resilient survivor of institutional placement. While living in Utah, she navigated a multihyphenate existence, balancing her Indigenous identity with her temporary role within a white Mormon household. For Kristie, "home" remained firmly anchored in Zuni Pueblo—its sacred landscape, ceremonial traditions, and close-knit clan connections. Her experience of living in the "big world" away from Zuni shaped how she raised her own children, instilling in them deep respect for all cultural backgrounds so they would never suffer the same culture shock she endured. Kristie's narrative connects to broader themes of immigrant and Indigenous identity discussed in class, such as Gwendolyn B. Bennett's (1924) \*To Usward\* and Claude McKay's (1919) \*If We Must Die\*, which articulate how marginalized communities assert self-worth, cultural pride, and human dignity in the face of prejudice and institutional control.
