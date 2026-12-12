@@ -22,8 +22,8 @@ summary: "An oral history of Kristie Cellicion's relocation from Zuni Pueblo to 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
 lead-image: images/immigrationn.jpeg
-lead-image-alt: "Short description of the image for screen readers"
-lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
+lead-image-alt: "Picture of Dowa: yallanne mountain (corn mountain)"
+lead-image-caption: ""Photo by Kristie Cellicion." Kristie Cellicion collection."
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
 # draft: true
