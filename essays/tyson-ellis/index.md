@@ -66,7 +66,7 @@ This section draws upon secondary sources and class materials to explain how the
 
 {% include essay/audio.html
   file="audio/tellis-interview.mp3"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+  caption="Theresa Holmes speaking on lack of knowledge on family history. Interview by Tyson, Albuquerque, November 3rd, 2026."
 %}
 
 Use a sentence or two to introduce the clip and explain why you chose it.
