@@ -92,8 +92,7 @@ When Kristie moved to Utah, her father offered crucial advice: stay grounded in 
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
-This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
-
+Throughout her journey, Kristie identified fundamentally as a Zuni woman, a devoted mother, and a resilient survivor of institutional placement. While living in Utah, she navigated a multihyphenate existence, balancing her Indigenous identity with her temporary role within a white Mormon household. For Kristie, "home" remained firmly anchored in Zuni Pueblo—its sacred landscape, ceremonial traditions, and close-knit clan connections. Her experience of living in the "big world" away from Zuni shaped how she raised her own children, instilling in them deep respect for all cultural backgrounds so they would never suffer the same culture shock she endured. Kristie's narrative connects to broader themes of immigrant and Indigenous identity discussed in class, such as Gwendolyn B. Bennett's (1924) \*To Usward\* and Claude McKay's (1919) \*If We Must Die\*, which articulate how marginalized communities assert self-worth, cultural pride, and human dignity in the face of prejudice and institutional control.
 
 ## Subheader 5: What this project taught me 
 
