@@ -82,7 +82,7 @@ We can connect Ankit's experience with the migration theory of chain migration d
 
 ## Food that migrated with me
 
-% include essay/figure.html
+{% include essay/figure.html
   image="/essays/vaibhav/images/ankit.jpg"
   alt="Photograph of Ankit Devarpalli"
   caption="Ankit Devarpalli, an Indian international student who maintains his connection with Hyderabad through food and cultural traditions. Courtesy of Ankit Devarpalli."
