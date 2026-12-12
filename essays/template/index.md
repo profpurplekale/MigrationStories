@@ -14,7 +14,7 @@ student: "Your Name"
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
-kicker: "Place to Place"
+kicker: "Zuni to Utah"
 
 # One sentence that appears on the home page card and under the title
 summary: "One sentence that tells readers what your family's migration story is about."
