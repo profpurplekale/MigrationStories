@@ -1,0 +1,130 @@
+---
+# ============================================================
+#  STEP 1 - FILL IN THE INFORMATION BETWEEN THE DASHED LINES
+#  Only change the text AFTER the colon on each line.
+#  Keep the quotation marks. Lines starting with # are notes.
+# ============================================================
+layout: essay
+
+# Title of your project
+title: "Boarding School Days"
+
+# Your name and course (shown under the title)
+student: "Maiyah King"
+course: "US Immigration History, Fall 2026"
+
+# Small label on the home page card, e.g. "Village to City"
+kicker: "Beyond the hogan"
+
+# One sentence that appears on the home page card and under the title
+summary: "Residential schools through the eyes of a Navajo girl."
+
+# Main image: a photograph or object that introduces your family migration story.
+# Upload your image into the "images" folder next to this file, then type its file name below.
+lead-image: images/placeholder.svg
+lead-image-alt: "Short description of the image for screen readers"
+lead-image-caption: "What the image shows, who is in it, and the source. Example: This is a collage of women in front of a traditional Navajo home and another photo of girls who attended the Ganado mission school my grandmother attended."
+
+# To hide an unfinished essay from the home page, remove the # in front of the next line
+# draft: true
+---
+
+{% comment %}
+  ============================================================
+  HOW TO USE THIS TEMPLATE
+  ============================================================
+  1. Copy this whole "template" folder and rename the copy with your
+     name, e.g.  essays/maria-lopez
+  2. In YOUR copy, fill in the information at the top of this file.
+  3. Replace each paragraph below with your own writing.
+     Keep the ## marks, but change the words after them to your own subheader.
+  4. To add a picture, audio clip, or video, upload the file into your folder
+     (images go in "images", audio goes in "audio") and change the file name
+     inside the quotation marks in the matching block below.
+  Text in a block like this one is a note. Readers can't see it.
+  ============================================================
+{% endcomment %}
+
+When we think of immigration stories we often think of people coming to the United States from another country. Although I have some family members whose parents immigrated to the U.S I felt I could relate more to my maternal grandmother's story. I initially wanted her to cover the story of the long walk but then I remembered how she would always talk about what life was like growing up. She is in her eighties now and the 1940s seems like a long time ago. It actually wasn't so long ago. I instead asked her what it was like attending a Native American residential school. She had lots to say about her experience. 
+
+## Where have our children gone?
+
+My grandmother leaving to boarding school with her twin sister is a story most native families also share. These schools were created in the mid 1800s and ended in the mid twentieth century. The whole point was to have native children assimilate into white American culture. That meant only speaking English, learning gender based home etiquette, and learning American curriculum, and mannerisms. Children were usually taken from their homes and if parents refused they would be imprisoned or food rations or any assistance the government granted them would be withheld. The conditions at these schools were often full of abuses. The migration stories of so many native families are often unheard of because they did not voyage to another place in search of a new life, instead these are stories of being sent somewhere unfamiliar in your homeland and learning how to navigate learning "American" culture. Although traumatic, most of the elders I have spoken with tried to make the most of their youth in these institutions by making friends, visiting their parents ect. Post-residential school culture is an interesting topic. It is one of pain and resilience.
+
+## Pre and Post residential school culture
+
+{% comment %}
+  AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
+  VIDEO: to use YouTube instead, delete the audio block and paste this in its place:
+
+  {% include essay/video.html
+    url="https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    caption="10-25 words: who is speaking, what they describe, and a citation."
+  %}
+{% endcomment %}
+
+{% include essay/audio.html
+  file="audio/sample-clip.wav"
+  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+%}
+
+I chose this audio clip because my grandmother remembers how they spoke zero english when they arrived at school.
+
+When my grandmother and her sister left for boarding school they were about 6. They had only known a traditional Navajo life until this time. Their older brothers and sisters and mother had attended and spoke English but did not teach them out of respect for their father. My grandmother describes being scared when they arrived. They did not come to this place by choice but instead adapted and learned American curriculum and culture. Although the whole point was to erase native identity it just doesn't work like that. My grandmother and her family all utilized native culture and what they learned at school and applied it to the constantly changing America around them and helped their people. By translating for their people, building careers in teaching, politics and agriculture. Native folks adapted. I relate this story to Talk to me Milagros,  Milagros is reluctant to change so much about herself for American society. She seems stubborn and strange when really she did not ask to be changed and is unsure of American culture. I think this is how many native people felt when attending or sending their children to these institutions. 
+
+
+## The people remember
+
+ {% include essay/figure.html
+  image="/essays/template/images/placeholder.svg"
+  alt="Placeholder for a photograph of an important object or place"
+  caption="Here is a photo of Navajo women cooking. My grandmother found a lot of comfort in her mothers cooking and being around her family."
+%}
+
+ My grandmother did not really have a specific object for her story. She mostly relied on her memories. She spoke about the things she remembers from her childhood. She really enjoyed talking about being home with her mom and dad. The smell of food cooking, herding their many sheep, playing games with her siblings. I think when they went to school they had to change their mannerisms a lot. Although there was not a singular physical object she could think of, I related this to how a lot of native history has survived. Through oral history, speaking and keeping record. It is amazing how we know so much just through speaking and practicing. The way she describes these parts of her migration story like the dormitories to the rugs her mother wove helped create a picture in my mind and I could visualize the story she was telling in great detail. 
+
+## Native American in America
+{% include essay/figure.html
+  image="/essays/template/images/placeholder.svg"
+  alt="Placeholder for an archival photograph"
+  caption="My grandmother in her teenage-young adult years. A drawing of her mother in the left corner."
+%}
+
+My grandmother's youth was a whirlwind of the Navajo traditional world and the culture of the American twentieth century. So many people experienced this in their own ways. I want to bring up a quote from a previous article: We are stateless but we have rights. Khalida is asked by the research assistant what America means to her. She states it is just a place she was born. Patriotism is valued in any country. My grandmother's brother was a code talker, her husband served in the air force, and when I asked her does she consider herself American she says she considers herself Dine, Navajo before anything else. Finding belonging is a unique aspect of any migration especially when you have a complex relationship with a particular nation or state. It is the reminders through solidarity, food, and music that home remains with us wherever we may go. That is truly resilience. 
+
+
+## In conclusion 
+
+I am happy I chose to ask my grandmother more about her experience in boarding school. I had only heard pieces of it growing up. I see her story as a true testament of indigenous resilience. Despite all the efforts to kill the Indian and save the man, he instead lived to see the days the residential schools shut down.
+
+
+{% comment %}
+  OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
+
+  {% include typography/pullquote.html text="\"A short, powerful line from your interview.\"" %}
+{% endcomment %}
+
+## References
+
+### Primary sources
+
+Wilson, Lorraine. Oral history interview. Interviewed by Your Maiyah King. Albuquerque, New Mexico, November, 5th, 2026.
+
+### Secondary sources
+
+
+Citations:
+
+Abu El-Haj, T. R. (2015). We are stateless, but we still have rights. In Unsettled belonging: Educating Palestinian American youth after 9/11 (pp. 74–100). University of Chicago Press. https://canvas.unm.edu/courses/75227/pages/week-7-readings?module_item_id=4986219
+Galang, M. E. (1996). Talk to me, Milagros. In Her wild American self. Coffee House Press. https://canvas.unm.edu/courses/75227/pages/week-6-readings?module_item_id=4986031
+
+Photo Citations:
+
+Hub Pages, 2020. Hogan photo. https://discover.hubpages.com/travel/The-Navajo-Hogan-A-House-of-Earth-and-Sky
+
+Arizona Memory project, 1940. Girls at Ganado Mission School. https://azmemory.azlibrary.gov/nodes/view/236180
+
+King. M, 2026. Grandmother’s photo album. A collage of young Lorraine and her mother. 
+
+
+
