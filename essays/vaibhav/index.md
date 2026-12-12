@@ -10,7 +10,7 @@ layout: essay
 title:  "Finding a Second Home Without Losing the First"
 
 # Your name and course (shown under the title)
-student: "vaibhav. A"
+student: "vaibhav A."
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
@@ -108,7 +108,7 @@ The journey of Ankit can be linked to the issue of transnational belonging discu
 
 During the interview, I also discussed the Jewish family from Anzia Yezierska's "Children of Loneliness" (Yezierska 1923). Ankit believed that people should experience different cultures without leaving their roots behind (Devarpalli 2026, 17:22)
 
-## Subheader 5: What This Journey Taught Me
+## What This Journey Taught Me
 
 Ankit's point that “Unm is my second home” hit me hard. Now that I reflect back on it, yes he was right and so are you, I never thought before that yes Unm is home too. Since being an Indian international student like you, I felt connected to him on many accounts in the project. Through this exercise, I learned that migration is not only about changing countries but forming connections without forgetting our roots.
 
