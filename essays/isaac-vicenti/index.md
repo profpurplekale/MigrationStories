@@ -79,7 +79,7 @@ When Kristie moved to Utah, her father offered crucial advice: stay grounded in 
  {% include essay/figure.html
   image="images/immigartttion.jpeg"
   alt="Picture of Dowa: yallanne mountain (corn mountain)"
-  caption="Picture of Dowa: yallanne mountain (corn mountain) Photo by Kristie Cellicion." Kristie Cellicion collection."
+  caption="Picture of Dowa: yallanne mountain (corn mountain) Photo by Kristie Cellicion. Kristie Cellicion collection."
 %}
 
  This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
