@@ -7,7 +7,7 @@
 layout: essay
 
 # Title of your project
-title: "Template: Your Family Migration Story"
+title: "Migration and Assimilation"
 
 # Your name and course (shown under the title)
 student: "Tyson Ellis"
@@ -17,11 +17,11 @@ course: "US Immigration History, Fall 2026"
 kicker: "Place to Place"
 
 # One sentence that appears on the home page card and under the title
-summary: "One sentence that tells readers what your family's migration story is about."
+summary: "What it means to lose one's ancestry."
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: images/sample-image.jpg
+lead-image: images/tellis-ellis-island.jpg
 lead-image-alt: "Short description of the image for screen readers"
 lead-image-caption: "What the image shows, who is in it, and the source. Example: Maria and Jose Lopez outside their first apartment, Chicago, 1968. Courtesy of the Lopez family."
 
