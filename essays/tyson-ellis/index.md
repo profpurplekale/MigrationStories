@@ -73,7 +73,7 @@ An integral part of the Austro-Hungarian Empire, the nation of Hungary was facin
 
 This is an excerpt from an interview I conducted with my mother on the topic of our family history. Though she was able to give some information, the most prominent answer seemed to be some variation of "I don't know." The point of this is to highlight the kind of history that is lost through the course of assimilation.
 
-Assimilation is the process of a minority group adopting the prevailing cultural norms and beliefs of the predominant majority within a society. One piece of fiction, though based on actual experiences, is the book Children of Loneliness by Anzia Yezierska. The second short story in this book, also called "Children of Loneliness," features a Jewish family from eastern Europe and who migrated to the United States. Strife arises as the daughter begins to feel a great disconnect with her parents as she goes to college and adapts to American culture and customs (Yezierska, 1923). 
+Assimilation is the process of a minority group adopting the prevailing cultural norms and beliefs of the predominant majority within a society. One piece of fiction, though based on actual experiences, is the book "Children of Loneliness" by Anzia Yezierska. The second short story in this book, also called "Children of Loneliness," features a Jewish family from eastern Europe and who migrated to the United States. Strife arises as the daughter begins to feel a great disconnect with her parents as she goes to college and adapts to American culture and customs (Yezierska, 1923). 
 
 Connecting this with my own family's history, many immigrant families eventually assimilate into the dominant culture of their new country. The timeframe of how this happened has been lost, but the ending remains clear, in the modern day the history of the family has been forgotten along with their struggles and journey.
  
@@ -90,20 +90,22 @@ Connecting this with my own family's history, many immigrant families eventually
 
 	American goulash is wildly different from its traditional Hungarian counterpart. Often filled with pasta and tomato sauce, the American dish has a lot of inspiration from Italian-American cooks. Across the country, countless variations exist such as adding green beans or rice, but the overall constitution remains the same (Ephanov, 2022). Here a very clear and obvious difference is seen, naturally emerging as generations diverge culturally. One staying in their native land and the other becoming more Americanized.
 
-## Subheader 4: 4-8 words Identity and Place in Society
+## Assimilation Across America
 
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="images/tellis-hungarian-immigrants.jpg"
   alt="Placeholder for an archival photograph"
-  caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
+  caption="A photograph taken of Hungarian immigrants passing through Ellis Island. Augustus Sherman, New York, 1905."
 %}
 
-This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+	America has long been described as a "melting pot" where peoples of all different cultures co-exist, intermingle, and create a tapestry of uniqueness that transcends beyond any singular culture. This is only partially true, as America has long made it a policy (both official and unoffical) to assimilate immigrants and other minorities into the hegemonic and dominant culture. Boarding schools tried to "kill the Indian, save the man," Teddy Roosevelt raged against "hyphenated-Americans," and countless citizens are discriminated against in job hiring for having names that sound "too foreign." All of this, and many more, culminates in the creation of a society where assimilation is not just expected, it's practically necessary.
+
+	As touched on before, one book that examines this topic is Children of Loneliness by Anzia Yezierska. In the story, we see the assimilation of Rachel Ravinsky into American culture after she left for college. Though she initially derides her family for being "savages," there hides a feeling of isolation and alienation. This comes from a feeling of not fitting into either world, being disconnected from the culture of her homeland but also still being seen as too foreign to truly belong with other people who fit into "standard American culture" (Yezierska, 1923). This is the journey of assimilation, and one that can eventually end up with this very history being erased.
 
 
-## Subheader 5: What this project taught me 
+## What This Means to Me
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+	This project has taught me a lot, and looking back I can reflect both on how much I know and how much I don't know. Hearing the stories of people who can recall family histories going back generation after generation, I realize how little I know of my own. I don't know if I ever will be able to learn the full story of my family's migration to America. Too much of it may have been lost forever, forgotten by accident or possibly even deliberatly buried. However, the stories of countless peoples, the hardship and struggles they faced to preserve their own culture and history, will stay with me forever.
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
@@ -115,8 +117,19 @@ This concluding section addresses your experience of doing this project. What di
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+Sherman, Augustus. Hungarian immigrants, Ellis Island, New York. Photograph. New York City, 1905. New York City. 
+
+Ellis, Tyson, and Theresa Holmes. Immigration story. Personal, November 3, 2026.
 
 ### Secondary sources
 
-List the articles, books, and class readings you cited, in Chicago style.
+Abramitzky, Ran. "What History Tells Us About Assimilation of Immigrants." Stanford Institute for Economic Policy Research (SIEPR), April 2017. https://siepr.stanford.edu/publications/policy-brief/what-history-tells-us-about-assimilation-immigrants. 
+
+Ephanov, Nikita. "Hungarian vs. American Goulash: What's the Difference?" Tasting Table, August 22, 2022. https://www.tastingtable.com/972143/hungarian-vs-american-goulash-whats-the-difference/. 
+
+Koman, Rita G. "Ellis Island: The Immigrants' Experience." OAH Magazine of History 13, no. 4 (1999): 31-37. http://www.jstor.org/stable/25163308. 
+
+Papp, Susan, and Joe Esterhas. "The Great Immigration (1870-1920)." Hungarian Americans and Their Communities of Cleveland. https://pressbooks.ulib.csuohio.edu/hungarian-americans-and-their-communities-of-cleveland/chapter/the-great-immigration-1870-1920/. 
+
+Yezierska, Anzia. "Children of Loneliness." Project Gutenberg, August 7, 2023. https://www.gutenberg.org/cache/epub/71361/pg71361-images.html. 
+
