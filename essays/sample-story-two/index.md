@@ -1,65 +1,68 @@
 ---
 layout: essay
-title: "Sample Essay: Building Community in a New Place"
-student: "Student Name"
+title: "my perents"
+student: "jesus"
 course: "US Immigration History, Fall 2026"
 kicker: "Sample Essay"
-summary: "A placeholder essay showing how a family story about community, tradition, and settling in might be organized."
-thumbnail: /assets/images/immigration_collage.jpg
+summary: "story of my parents."
+thumbnail: /assets/images/sfssfsfsfsfsf.jpg
 thumbnail-position: 50% center
 thumbnail-zoom: 1.9
 thumbnail-origin: 20% 70%
-lead-image: /essays/template/images/placeholder.svg
+lead-image: /assets/images/sfssfsfsfsfsf.jpg
 lead-image-alt: "Placeholder for a photograph or object that introduces the family"
-lead-image-caption: "Sample placeholder. Describe the photograph or object and cite its source, for example: Courtesy of the family, 1972."
+lead-image-caption: "this was new mexico in 1996."
 position: 2
 ---
 
-This is a sample introduction. In a finished essay, this paragraph introduces readers to the family: who they are, where they came from, where they settled, and when they moved. This sample imagines a family that arrived in a new city, found neighbors from the same region, and helped start a place of worship, a small business, and a network of mutual support. A student would write about 100 to 120 words here, naming the people, places, and years that matter most to the story.
+
+
+This is my family and their version, and some of it's really I will not go too deep into what how and how did they got into American let's just. But they used to leave Mexico in. But after coming into America because they really wanted to get better future for future which they truly had a rocky start. Since they had a shack in the middle of nowhere and very little food, they had to work really hard to get everything in their life. 
 
 ## How communities take root
 
-This sample paragraph connects one family's story to the wider history of migration. It might explain how newcomers often settled near others from the same region, how chain migration brought relatives and friends, and how shared institutions such as religious centers, mutual aid groups, and local businesses helped people adjust. It might also discuss the obstacles families met, including discrimination, language barriers, and restrictive laws. A real essay draws on class readings and other secondary sources here and cites them in Chicago style, in about 150 to 250 words.
+All I am going to really talk about is how my family was in Mexico. what the really brought to them including that they crossed the border, what they faced in that time and US how they're dealing with illegal immigration and how predatory it is. Which was passed down and signed into law by President Bill Clinton on September 30, 1996, which is a modification of the 1952 McCarran-Walter Act, which is extremely bad as it is. This foreshadows that the higher-ups just want something from Mexico and it’s extremely sad to see it. Is extremely sad but not that surprising the elites just wanted some money in the end which is another foreshadowing. 
 
 ## In their own words
-
-{% include essay/audio.html
-  file="/essays/template/audio/sample-clip.wav"
-  caption="Sample placeholder. A family member remembers their first months in a new community. Interview by the student, City, Month Day, Year."
+{% include essay/video.html
+  url="(https://www.youtube.com/watch?v=iKHl__BEsD0&t=37s)"
+  caption="Who is speaking, what they describe, and your citation."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+it's a deep exlpantiona really why the pushed this bill
 
 ## The journey, an object, and a sense of home
 
-This sample paragraph describes the journey as a whole, from the decision to leave through the first years of settling in. It would introduce an object that holds the story, such as a piece of clothing, a cooking tool, or a religious item, and explain why it matters. It would reflect on identity and place: how the family stayed connected to their heritage while becoming part of a new community. Students draw directly on the oral history and cite it. This section runs about 300 to 350 words.
+All they really had was the most basic, which they had almost nothing of but clothes from Mexico. which they explained were only jeans and a t-shirt only to work anywhere, which my father worked in construction doing pavement for years and my mother. She wanted to work 6 different jobs, including cleaning for rich people's houses. And what they had to had is What from had from Chihuahua is their clothes. My father had to leave his 10-plus brothers and sister to go to America, and my mother left her parents who fought, but they both really wanted to get a better place than being almost homeless. The only thing they brought with them was their clothes from Mexico, and that’s it; they did not bring any cooking utensils. I ended up asking them why they didn’t bring them; they said it was because “they did have a way to carry them”, only clothes. A couple years went by; they still had to deal with racist people in 1996. They had nobody to rely on, no community, no help from Mexico; they were alone. But in 1996 they didn't have it any easier. Because it was the height of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 (IIRIRA), signed into law by President Bill Clinton on September 30, 1996. They signed because many “illegal immigrants are coming in from Mexico,” but that wasn't the case; they just want cheap labor from Mexico, which they kept trying for years. In 1986 they could go and work on US soil, but importantly, you can’t leave that area. Which is really based in many ways because some illegal immigrants are very honest and hard-working people.
 
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="/assets/images/images (8).jpeg"
   alt="Placeholder for a photograph of an important object or place"
   caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
 %}
 
 ## Other stories of community and belonging
 
-This sample paragraph compares the family's story with other migration stories from class. It might note how earlier groups also built neighborhoods and institutions, and how the circumstances of each group differed. Students name specific readings or examples and cite them. This section runs about 125 to 175 words.
+There is a story close to me because my parents suffered because of immigration, and this connects to the origins of the anti-Mexican criminalization of undocumented entry.
+
+Under the McCarran-Walter Act of 1952, and after it was signed into law by President Bill Clinton on September 30, 1996, it was the same bill but modified to get what they really want from both cases: cheap labor and to treat them poorly, which is really cruel to even think about. To me, this is why they do this in the first place: people and greed, which is really just terrible. 
 
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="/assets/images/primary_9404_20170628134457.jpg"
   alt="Placeholder for an archival photograph"
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
 ## What this project taught me
 
-This sample conclusion reflects on what the student learned about their family, about migration, and about history. It might note how community shapes the experience of arriving somewhere new. A student would write about 70 to 85 words here.
+What this project taught is how people can be so cruel and justify it for whatever reason they want. It is really sick to hear about, but sometimes it is really the cold, hard truth when. When going and reading both bills, it really does surprise me that all they really meant is to surprise a specific race. 
 
 ## References
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Student Name. City, Month Day, Year.
+my family
 
 ### Secondary sources
 
-Sample citations go here, in Chicago style.
+The Anti-Mexican Origins of the Criminalization of Undocumented Entry under the Mccarran-Walter Act of 1952 by S. Deborah Kang :: SSRN, papers.ssrn.com/sol3/papers.cfm?abstract_id=4339698. Accessed 11 Dec. 2026.

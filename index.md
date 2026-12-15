@@ -1,8 +1,8 @@
 ---
-title: "US Immigration History"
+title: "my family Immigration History"
 layout: base
 date: 2026-10-13
-header-image: "/assets/images/immigration_collage.jpg"
+header-image: "/assets/images/mar09_villa_and_elpaso_250.jpg.jpg"
 header-zoom: 95%
 header-title: Family Migration Stories
 header-eyebrow: Oral History Project
