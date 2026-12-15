@@ -21,7 +21,7 @@ summary: "Examination of my famly migration history and how it relates to migrat
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: images/placeholder.svg
+lead-image: profpurplekale/MigrationStories/essays/odesza-pohl/images/Mayflower_in_Plymouth_Harbor,_by_William_Halsall.jpg
 lead-image-alt: This is a painting of the departure of the Mayflower from Putney, England in 1620. This is the ship that carried my ancestor to America. 
 lead-image-caption: This is a painting of the departure of the Mayflower from Putney, England in 1620. This is the ship that carried my ancestor to America. 
 
